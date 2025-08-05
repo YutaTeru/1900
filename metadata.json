@@ -1,0 +1,5 @@
+{
+  "name": "Vocabulary Quiz Generator",
+  "description": "Create custom vocabulary quizzes from a word list. Select a range of words, the number of questions, and the quiz format (EN to JA or JA to EN) to test your knowledge.",
+  "requestFramePermissions": []
+}
